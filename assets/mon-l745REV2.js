@@ -1,0 +1,1 @@
+var e={phuKien:`Phụ kiện cho thú`,chuong:`Chuồng thú`,doChuong:`Đồ trong chuồng`,nongTrai:`Đồ trang trí nông trại`},t=[`Cổ điển`,`Ngọt ngào`,`Phiêu lưu`];export{t as n,e as t};
